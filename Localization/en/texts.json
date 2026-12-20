@@ -1,0 +1,85 @@
+{
+  "title": "Intemperance",
+  "versionPrefix": "ver.",
+  "language": "EN",
+  "masterOn": "Mod enabled",
+  "masterOff": "Mod disabled",
+  "on": "Enabled",
+  "off": "Disabled",
+  "points": "pts",
+  "close": "Close",
+  "switchLanguage": "Русский",
+  "more": "More",
+  "chooseLanguage": "Language",
+  "back": "Back",
+  "details": "Show or hide description",
+  "sacrifice": "Sacrifice",
+  "defer": "Defer",
+  "unavailable": "Unavailable",
+  "debtLocked": "Unavailable until the debt is paid",
+  "profileExport": "Export settings",
+  "profileImport": "Import settings",
+  "profileHint": "Select a file from Profiles to apply its settings",
+  "profileEmpty": "No settings files",
+  "profileRestore": "Restore base profile",
+  "profileRestoreConfirm": "Restore factory defaults in profile_base.json?",
+  "profileRestoreHint": "Current settings will stay the same. Import the profile to apply it.",
+  "profileReset": "Restore",
+  "profileRestored": "Profile restored",
+  "profileConfirm": "Save the current settings to a new file?",
+  "profileSave": "Save",
+  "profileCancel": "Cancel",
+  "profileListError": "Could not open the Profiles folder",
+  "profileSaved": "Saved to Profiles",
+  "profileLoaded": "Settings applied",
+  "profileInvalid": "Unreadable or invalid profile",
+  "profileVersion": "Incompatible profile version",
+  "profileValue": "Invalid value",
+  "profileWriteError": "Could not save file",
+  "rows": [
+    [
+      "Devilish Endurance",
+      "Femme’s intoxication limit is multiplied by N from the start of the round. The result is rounded to the nearest whole number."
+    ],
+    [
+      "Hostess’s Privilege",
+      "Femme has an N% chance to choose her glass first. If she does not get first pick, the chance rises by M% for the next selection, up to K%. The chance resets to N% when she gets first pick and at the start of each round, including replays after a draw."
+    ],
+    [
+      "The Third Glass",
+      "From the second turn onward, once the player and Femme have each chosen one glass, there is an N% chance that the game will select a third glass at random from those left on the table.\nThe participant whose drink is closer in strength to the third drink wins. The strength of the winner’s drink is reduced by M%. If both drinks are equally close, neither changes.\nAt least one glass must remain unclaimed. Both chosen drinks must have positive strength and allow changes to their strength. These restrictions do not apply to the third glass."
+    ],
+    [
+      "Last Mercy",
+      "When Femme reaches or exceeds her intoxication limit, she has an N% chance to avoid defeat. Her intoxication drops to leave a margin of M below her limit. M can be set in points or as a percentage of her limit.\nThis effect can trigger once per round. It becomes available again if the round is replayed after a draw."
+    ],
+    [
+      "Devilish Limit",
+      "If Femme’s intoxication is at least N% of her limit before she drinks, each drink stronger than M% of that limit gives her only K% of its final strength in intoxication points. Fractions are rounded down.\nDrinks at or below the M% threshold still have their full effect."
+    ],
+    [
+      "Vicious Circle",
+      "Each consecutive turn in which the player drinks only water adds N points to the strength of the player’s next alcoholic drink, up to a total bonus of M points.\nThe entire bonus applies to the first alcoholic drink the player consumes and then resets. Strength cannot exceed 99."
+    ],
+    [
+      "Demons’ Share",
+      "After every Nth card played, the player must sacrifice one card of their choice. The sacrifice can be deferred. Until the debt is paid, the player can receive cards but cannot play them.\nThe debt and card counter carry over between turns. Both reset at the start of each round, including replays after a draw."
+    ],
+    [
+      "Blind Feast",
+      "Once either participant reaches K% of their intoxication limit, each new set of drinks can trigger the Feast. The initial chance is N%.\nDuring the Feast, the contents of the set and the strength of each drink are hidden. Inspection cards reveal only intoxication points. Modification cards work as usual.\nA reroll costs G coins plus M% of the normal reroll price. Even a free reroll costs G coins during the Feast.\nIf no Feast occurs during a turn, the chance rises by P% on the next turn, up to H%. Each new set after a reroll can trigger the Feast at the same probability.\nWhen the Feast triggers, the chance immediately resets to N%. The next turn also starts at N%. Each new round or replay after a draw resets the chance to N% and requires either participant to reach K% again."
+    ],
+    [
+      "Hellish Toast",
+      "Once the player and Femme have chosen their glasses, there is an N% chance they will swap drinks. A swap is possible only if the player’s intoxication is at or below M% of their limit."
+    ],
+    [
+      "From the Heart",
+      "Femme has an N% chance to give the player a card matching the drink she had. The card appears in the player’s hand at the next card selection, even if the player has not yet collected the corresponding soul."
+    ],
+    [
+      "Deadly Curiosity",
+      "Each time the player inspects an alcoholic drink, it has an N% chance to gain M points of strength, up to 99. The original strength appears first, followed by the new value in purple.\nInspecting the same glass again can increase its strength further. The increase applies to both the player and Femme. Water is unaffected. The purple number at the lower right of the result shows the total strength bonus."
+    ]
+  ]
+}

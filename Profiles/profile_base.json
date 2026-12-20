@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "functions": {
+    "endurance": { "enabled": true, "multiplier": 1.1 },
+    "hostess": { "enabled": true, "chance": 15, "step": 10, "cap": 45 },
+    "fate": { "enabled": true, "chance": 25, "reduction": 40 },
+    "mercy": { "enabled": true, "chance": 20, "reserve": 15, "unit": "relative" },
+    "limit": { "enabled": true, "activation": 55, "strength": 15, "efficiency": 75 },
+    "cycle": { "enabled": true, "step": 1, "cap": 3 },
+    "demons": { "enabled": true, "interval": 3 },
+    "blind": { "enabled": true, "chance": 12, "rate": 200, "threshold": 35, "step": 8, "cap": 36, "coins": 100 },
+    "toast": { "enabled": true, "chance": 10, "threshold": 55 },
+    "gift": { "enabled": true, "chance": 25 },
+    "curiosity": { "enabled": true, "chance": 25, "bonus": 2 }
+  }
+}

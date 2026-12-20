@@ -1,0 +1,27 @@
+{
+  "hostess": [
+    "My bar, my rules. I go first!",
+    "Easy there. I’ve got my eye on that one.",
+    "Can you guess which one I’ll pick?",
+    "The hostess gets first pick.",
+    "This one’s mine. Feeling brave?"
+  ],
+  "demons": [
+    "Come on… You can spare one card for me, can’t you?",
+    "Mmm… Which one did you save for me?",
+    "Let me guess… Keeping your favorites for yourself?",
+    "It’s just one card. Why so pale?"
+  ],
+  "blind": [
+    "How about a blind date?"
+  ],
+  "toast": [
+    "Let’s drink arm in arm, darling!"
+  ],
+  "gift": [
+    "Oh, I think I have something for you!",
+    "Here, darling. I’m feeling generous today!",
+    "A little surprise for you!",
+    "Guess what I saved for you?"
+  ]
+}
